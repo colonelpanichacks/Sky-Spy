@@ -430,10 +430,10 @@ Sky-Spy is an **official OUI-SPY firmware** from [colonelpanichacks](https://git
 All OUI-SPY firmware shares the same thread-safe, non-blocking buzzer architecture and professional FreeRTOS task design.
 
 ### Dependencies
-- **Arduino Framework:** ESP32 Arduino Core v3.2.0
-- **ArduinoJson:** v6.21.5
-- **ESP-IDF:** v5.4
-- **BLE Libraries:** ESP32 BLE Arduino
+- **Arduino Framework:** ESP32 Arduino Core v3.3.13 (platform pinned to release `55.03.313` in `platformio.ini` — core 4.x removed the classic BLE API this firmware uses)
+- **ArduinoJson:** v6.21.6
+- **ESP-IDF:** bundled with the pinned Arduino core
+- **BLE Libraries:** bundled with Arduino core 3.x (`BLEDevice`/`BLEScan` API — provided by the framework, no `lib_deps` entry needed)
 
 ### License
 This project is provided as-is for educational and research purposes. Inherits licensing from:
